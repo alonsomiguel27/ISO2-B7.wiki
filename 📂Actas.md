@@ -5,5 +5,6 @@
 | Acta x  | - | - |
 | Acta x  | - | - |
 ## 📑 Acta 1
+### 📘Título
 ### 👥 Asistencia
 Todos los miembros del grupo
