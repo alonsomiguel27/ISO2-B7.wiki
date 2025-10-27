@@ -8,4 +8,4 @@
 ### 📘Título
 Organización y reparto de roles
 ### 👥 Asistencia
-Todos los miembros del grupo
+Todos los miembros del grupo ✅
