@@ -26,3 +26,8 @@ Para tener una dinámica más liberal optamos por no establecer una fecha fija d
 Con los roles ya establecidos, fijamos como objetivo principal para la siguiente reunión organizar los requisitos, analizar el paradigma a usar, establecer casos de uso (y si es posible, grupos funcionales).
 También fijamos como objetivo el asegurarse que todos los integrantes tuviesen a su disposición el entorno GitHub operativo y enlazado, en caso de haber algún error, los expertos en GitHub, tratarán de solventar los problemas producidos
 ## 📑 Acta 2
+### 📘Título
+Identificación de requisitos y casos de uso
+### 👥 Asistencia
+Todos los miembros del grupo ✅
+### 📖 Detalles de la reunión
