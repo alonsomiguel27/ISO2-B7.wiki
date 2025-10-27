@@ -6,5 +6,6 @@
 | Acta x  | - | - |
 ## 📑 Acta 1
 ### 📘Título
+Organización y reparto de roles
 ### 👥 Asistencia
 Todos los miembros del grupo
