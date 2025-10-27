@@ -22,3 +22,5 @@ Tras conocernos brevemente, realizamos el reparto de roles, y el equipo quedó c
 | Experto en Maven  | Arturo Domenech Castellanos |
 
 Para tener una dinámica más liberal optamos por no establecer una fecha fija de reuniones, para no comprometer a ningún miembro del equipo a una presión innecesaria, sin embargo, nos comprometimos a realizar una reunión semanal, con fecha fijada en la reunión anterior, de esta manera tendríamos un seguimiento habitual durante todo el proyecto
+### 🔥 Objetivos siguiente reunión:
+Con los roles ya establecidos, fijamos como objetivo principal para la siguiente reunión organizar los requisitos, analizar el paradigma a usar, establecer casos de uso (y si es posible, grupos funcionales).
