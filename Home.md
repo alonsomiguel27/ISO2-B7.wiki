@@ -1,3 +1,4 @@
 # Bienvenidos a la wiki del grupo B.07 # 
 # Introducción
-dsdfsdf
+Esta wiki se utilizará a modo de seguimiento para la documentación de un proyecto para la asignatura de ISO-2. En ella, se publicarán todos los avances referidos al proyecto como actas de las reuniones de equipo, documentos de especificaciones, etc.
+La implementación del proyecto se apoyará en una metodología de desarrollo específica, el Proceso Unificado de Desarrollo (PUD)
