@@ -1,8 +1,8 @@
 # 📄 Actas de reuniones
 | Nº Acta | 📄 Título | 📅 Fecha |
 |:-------:|:---------:|:--------:|
-| [Acta 1](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-1)  | Organización y reparto de roles | 08/10/205 |
-| Acta 2  | Identificación de requisitos y casos de uso | 17/10/2025 |
+| [📝Acta 1](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-1)  | Organización y reparto de roles | 08/10/205 |
+| [📝Acta 2](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-2)  | Identificación de requisitos y casos de uso | 17/10/2025 |
 | Acta x  | - | - |
 ## 📑 Acta 1
 ### 📘Título
