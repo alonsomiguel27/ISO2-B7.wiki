@@ -3,9 +3,9 @@
 Esta wiki se utilizará a modo de seguimiento para la documentación de un proyecto para la asignatura de ISO-2. En ella, se publicarán todos los avances referidos al proyecto como actas de las reuniones de equipo, documentos de especificaciones, etc.
 La implementación del proyecto se apoyará en una metodología de desarrollo específica, el Proceso Unificado de Desarrollo (PUD)
 # 👥 Integrantes
-* Alonso De Miguel Herencia (Coordinador)
-* Mario Burdallo Camargo (Secretario)
-* Manuel Sánchez Cabrerizo (Experto en GitHub)
-* Hugo Arévalo Llamosas (Experto en GitHub)
-* Marcos Heredia Cerro (Experto en Maven)
-* Arturo Domenech Castellanos (Experto en Maven)->
+* Alonso De Miguel Herencia (Coordinador)➡️ alonso.miguel@alu.uclm.es
+* Mario Burdallo Camargo (Secretario)➡️ mario.burdallo@alu.uclm.es
+* Manuel Sánchez Cabrerizo (Experto en GitHub)➡️ manuel.sanchez33@alu.uclm.es
+* Hugo Arévalo Llamosas (Experto en GitHub)➡️ hugo.arevalo@alu.uclm.es
+* Marcos Heredia Cerro (Experto en Maven)➡️ marcos.heredia@alu.uclm.es
+* Arturo Domenech Castellanos (Experto en Maven)➡️ arturo.domenech@alu.uclm.es
