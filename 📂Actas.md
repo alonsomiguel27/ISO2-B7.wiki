@@ -2,7 +2,7 @@
 | Nº Acta | 📄 Título | 📅 Fecha |
 |:-------:|:---------:|:--------:|
 | Acta 1  | Organización y reparto de roles | 08/10/205 |
-| Acta x  | - | - |
+| Acta 2  | Identificación de requisitos y casos de uso | 17/10/2025 |
 | Acta x  | - | - |
 ## 📑 Acta 1
 ### 📘Título
