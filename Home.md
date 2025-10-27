@@ -1,1 +1,1 @@
-Welcome to the ISO2-B7 wiki!
+# Bienvenidos a la wiki del grupo B.07 # 
