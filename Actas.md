@@ -6,3 +6,4 @@
 | Acta x  | - | - |
 ## 📑 Acta 1
 ### 👥 Asistencia
+Todos los miembros del grupo
