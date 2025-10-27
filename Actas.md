@@ -1,5 +1,6 @@
 # Actas de reuniones
-| nº Acta | Título | Fecha Reunión |
-|--------------|--------------|--------------|
-| Celda 1      | Celda 2      | Celda 3      |
-| Celda 4      | Celda 5      | Celda 6      |
+| Nº Acta | 📄 Título | 📅 Fecha |
+|---------|-----------|----------|
+| Acta 1  | Proyecto A | 2024-01-15 |
+| Acta 2  | Reunión equipo | 2024-01-20 |
+| Acta 3  | Revisión mensual | 2024-02-01 |
