@@ -35,3 +35,13 @@ Para esta reunión establecimos que dejaríamos definidos los requisitos y sus c
 Por cuestiones académicas, la reunión fijada para la semana siguiente, no se podrá celebrar, por lo que la siguiente reunión estará fijada en la semana de Santa Tecla, donde el equipo realizará grandes avances para poder comenzar la implementación lo antes posible.
 ### 🔥 Objetivos siguiente reunión
 Revisar que las interacciones así como su reparto en el tiempo son correctas
+## 📑 Acta 3
+### 📘Título
+Revisión de planificación y definir documentos de gestión
+### 👥 Asistencia
+Todos los miembros del grupo ✅
+### 📖 Detalles de la reunión
+Aunque el principal objetivo de esta reunión era revisar la planificación, consideramos que esta revisión se vería más complementada con la supervisión de los profesores de la asignatura, por lo que esta revisión se realizará el martes 4 de noviembre, hasta esa fecha, trabajaremos en los documentos sobre gestión de configuración y calidad, estos documentos quedarán publicados en la wiki (junto con el resto de documentos que definen el bloque1) tras la supervisión el martes 4 de noviembre.
+Justificación en la publicación de los documentos: creemos que, tras esa supervisión es posible que nuestros documentos puedan sufrir ligeras modificaciones, en caso contrario, es una manera de asegurarnos y dejar publicado la versión correcta.
+### 🔥 Objetivos siguiente reunión
+Definir entorno maven
