@@ -31,3 +31,7 @@ Identificación de requisitos y casos de uso
 ### 👥 Asistencia
 Todos los miembros del grupo ✅
 ### 📖 Detalles de la reunión
+Para esta reunión establecimos que dejaríamos definidos los requisitos y sus casos de uso (grupos funcionales en caso de poder identificarlos), también acordamos que la planificación de la agenda comenzaría en la fecha de esta reunión (17/10/2025), y aunque su comienzo pudiese ser posterior, a pesar de quedar definido que los fines de semana no se trabajaría, haríamos un "esfuerzo" para llevar al día el proyecto y no provocar retrasos.
+Por cuestiones académicas, la reunión fijada para la semana siguiente, no se podrá celebrar, por lo que la siguiente reunión estará fijada en la semana de Santa Tecla, donde el equipo realizará grandes avances para poder comenzar la implementación lo antes posible.
+### 🔥 Objetivos siguiente reunión
+Revisar que las interacciones así como su reparto en el tiempo son correctas
