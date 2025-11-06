@@ -45,3 +45,12 @@ Aunque el principal objetivo de esta reunión era revisar la planificación, con
 Justificación en la publicación de los documentos: creemos que, tras esa supervisión es posible que nuestros documentos puedan sufrir ligeras modificaciones, en caso contrario, es una manera de asegurarnos y dejar publicado la versión correcta.
 ### 🔥 Objetivos siguiente reunión
 Definir entorno maven
+## 📑 Acta 4
+### 📘Título
+Comprobación final de planificación y preparación del entorno
+### 👥 Asistencia
+Todos los miembros del grupo ✅
+### 📖 Detalles de la reunión
+Tras las supervisiones por parte del profesorado, encontramos ligeros errores en nuestra planificación, por tanto, una vez pasadas ambas clases (teoría y prácticas), nos reunimos para realizar una planificación correcta (detalles de la implementación en documento de requisitos y PUD) y definir el entorno Maven, que no había quedado claro anteriormente.
+### 🔥 Objetivos siguiente reunión
+El principal objetivo de la reunión de la semana que viene (celebrada preferiblemente a finales de semana, aunque está sujeta a cambios) es obtener feedback sobre como han ido las primeras iteraciones del proyecto, problemas encontrados, sugerencias de mejora en cuanto a desarrollo, etc.
