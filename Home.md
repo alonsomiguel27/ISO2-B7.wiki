@@ -13,6 +13,6 @@ La implementación del proyecto se apoyará en una metodología de desarrollo es
 | 📄Documento |  🔗Enlace | 
 |:-------:|:---------:|
 | Aspectos y requisitos  | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/ES-2IY2c_T5Ki48V43TrxhsBro710w2MR1bFNZw38TCrQA?e=ojSXy4) |
-|   |  | 
+| Casos de uso  | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/ESukwkadGsZKukfrdDMsKAEB8YBHdjnpVE3O59_h67Z8gA?e=o5KsoB) | 
 |   | |  
 | |  |
