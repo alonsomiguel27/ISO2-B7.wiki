@@ -11,6 +11,8 @@ La implementación del proyecto se apoyará en una metodología de desarrollo es
 * Arturo Domenech Castellanos (Experto en Maven)➡️ arturo.domenech@alu.uclm.es
 # 🤖 Tecnologías usadas
 **Microsoft Word**
+**Microsoft Excel**
+**Visual Paradigm v17.2 **
 # 📖 Documentos
 | 📄Documento |  🔗Enlace | 
 |:-------:|:---------:|
