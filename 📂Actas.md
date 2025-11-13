@@ -4,8 +4,8 @@
 | [Acta 1](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-1)  | Organización y reparto de roles | 08/10/205 |
 | [Acta 2](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-2)  | Identificación de requisitos y casos de uso | 17/10/2025 |
 | [Acta 3](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-3)  | Revisión de planificación y definir documentos de gestión| 03/11/2025 | 
-| [Acta 4](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-4)  | Comprobación final de planificación y preparación del entorno | 06/10/2025 |
-| [Acta 5](| [Acta 4](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-4)  | Reunión crítica sobre continuidad del sistema | 13/10/2025 |
+| [Acta 4](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-4)  | Comprobación final de planificación y preparación del entorno | 06/11/2025 |
+| [Acta 5](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-5)  | Reunión crítica sobre continuidad del sistema | 13/11/2025 |
 ## 📑 Acta 1
 ### 📘Título
 Organización y reparto de roles
