@@ -23,4 +23,4 @@ La implementación del proyecto se apoyará en una metodología de desarrollo es
 |Agenda del proyecto| [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alonso_miguel_alu_uclm_es/IQBwWsMVV20kQIR5aMyCsMDlASY-M42Tcg4ZNPMneCMbICY?e=j8R8th) |
 | Planificación del proyecto | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alonso_miguel_alu_uclm_es/IQBfsu7PxGLqTI5flkWqXjGlAV1rY_IlsQrDNUnEQ-bzhFg?e=0pYVTW) |
 | Gestión de calidad | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/IQD1oVlisHCcS4mJKmJ84UcwARJC9VTSapSZctOG0mb6UzM?e=Mq40xo) |
-|  |  |
+| Gestión de configuración | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/IQCzbjkA4atqTKBhooTyE-SeAYCPeF62wcJhEpZUNMdZbgM?e=gIKUhB) |
