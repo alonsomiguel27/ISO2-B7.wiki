@@ -21,3 +21,4 @@ La implementación del proyecto se apoyará en una metodología de desarrollo es
 |  Proceso Unificado de Desarrollo (PUD) | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/Eae9TO-YvFJNkGOamYpwFZUB-RABwEG_I8xj_tJoP0x6Qg?e=30scxb) |  
 | Diagrama de casos de uso| [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:u:/g/personal/alonso_miguel_alu_uclm_es/IQCq3RB5cDyjTqXxGzl_QiS9AYqqsxc004V2ULqFpO_v9x8?e=jYsI4j) |
 |Agenda del proyecto| [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alonso_miguel_alu_uclm_es/IQBwWsMVV20kQIR5aMyCsMDlASY-M42Tcg4ZNPMneCMbICY?e=j8R8th) |
+| Planificación del proyecto | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alonso_miguel_alu_uclm_es/IQBfsu7PxGLqTI5flkWqXjGlAV1rY_IlsQrDNUnEQ-bzhFg?e=0pYVTW) |
