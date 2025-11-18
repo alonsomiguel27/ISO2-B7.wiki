@@ -1,3 +1,4 @@
+![alt](https://upload.wikimedia.org/wikipedia/commons/f/f1/LogoUCLM.jpg)
 # Bienvenidos a la wiki del grupo B.07 # 
 # Introducción
 Esta wiki se utilizará a modo de seguimiento para la documentación de un proyecto para la asignatura de ISO-2. En ella, se publicarán todos los avances referidos al proyecto como actas de las reuniones de equipo, documentos de especificaciones, etc.
