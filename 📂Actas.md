@@ -81,3 +81,18 @@ Definir claramente los primeros pasos del trabajo teórico 2, esto incluye:
 1. Acordar las parejas para realizar cada uno de los problemas
 2. Identificar sobre que trata cada uno, definir enunciado, clases de equivalencia, valores de muestra, plantear pseudocódigo, etc.
 3. Habilitar en la wiki del proyecto un apartado dedicado a este segundo trabajo teórico
+## 📑 Acta 7
+### 📘Título
+Corrección crítica que permite el correcto desarrollo del sistema
+### 👥 Asistencia
+Todos los miembros del grupo ❌
+Por motivos de salud el integrante y secretario Mario Burdallo Camargo no ha podido asistir a la reunión convocada para esta semana, no obstante, se le enviará un documento en el que se tendrá por escrito todo lo hablado en la reunión (el contenido de este documento será similar al contenido del apartado Detalles de la reunión)
+### 📖 Detalles de la reunión
+Tras los problemas que tuvimos la semana pasada con maven, nuestra prioridad era solucionar cuantos antes esta situación, tras una reunión con nuestro profesor Jared y con la ayuda de todo el equipo de trabajo, especialmente de los compañeros con el rol de Experto en Maven, conseguimos solucionar el problema que presentábamos. A fecha de este acta, el problema con Maven está solventado, por lo que podemos seguir con la implementación. Como, debido a este problema, presentamos un retraso en cuanto a la implementación de iteraciones, y, con el deseo de llegar al 19 de diciembre (fecha límite de entrega), con el proyecto desarrollado, hemos optado por trabajar los fines de semana, aunque esto no esté remunerado, supondrá un gran beneficio a todo el equipo, el hacer un esfuerzo extra.
+Se verá un gran desarrollo en el repositorio este fin de semana, ya que, se adjuntarán las iteraciones que teníamos desarrolladas pero pendientes (consideramos más importante primero solucionar el problema con maven y adjuntar todo a adjuntar todo y luego solucionarlo).
+Para que quede reflejado en el proyecto, el sábado teníamos fijado la entrega de la iteración 5 y el lunes de la iteración 6, contando con el lunes de esta semana (24), realizaremos implementación todos los días (el retraso de los días 24, 26 y 27, se solucionará a la máxima brevedad).
+Puesto que este esfuerzo que nosotros realizamos no estaba previsto, no vemos necesario modificar la agenda, ya que en ella, queríamos reflejar la continuidad del proyecto real.
+Respecto al trabajo teórico, en la sesión teórica del miércoles (26), definimos las parejas y el problema asignado a cada uno, acordamos que, el martes (2), aprovecharíamos la sesión teórica para seguir con el problema, así como enlazar los repositorios de cada problema (ya creados) al repositorio principal (en que el que se encuentra esta wiki)
+### 🔥 Objetivos siguiente reunión
+Comprobar que el trabajo en iteraciones ya es correcto y que podemos llegar al plazo de entrega
+Dejar prácticamente terminado el trabajo teórico, para poder realizar revisiones sobre este con tiempo
