@@ -94,6 +94,7 @@ Se verá un gran desarrollo en el repositorio este fin de semana, ya que, se adj
 Para que quede reflejado en el proyecto, el sábado teníamos fijado la entrega de la iteración 5 y el lunes de la iteración 6, contando con el lunes de esta semana (24), realizaremos implementación todos los días (el retraso de los días 24, 26 y 27, se solucionará a la máxima brevedad).
 Puesto que este esfuerzo que nosotros realizamos no estaba previsto, no vemos necesario modificar la agenda, ya que en ella, queríamos reflejar la continuidad del proyecto real.
 Respecto al trabajo teórico, en la sesión teórica del miércoles (26), definimos las parejas y el problema asignado a cada uno, acordamos que, el martes (2), aprovecharíamos la sesión teórica para seguir con el problema, así como enlazar los repositorios de cada problema (ya creados) al repositorio principal (en que el que se encuentra esta wiki)
+Además, debemos cambiar el documento de gestión de la configuración, ya que no definimos correctamente como queríamos que fuese nuestra distibución, confundimos los términos de rama con módulo, por lo que, para todo esté alineado, cambiaremos y modificaremos este documento
 ### 🔥 Objetivos siguiente reunión
 Comprobar que el trabajo en iteraciones ya es correcto y que podemos llegar al plazo de entrega
 Dejar prácticamente terminado el trabajo teórico, para poder realizar revisiones sobre este con tiempo
