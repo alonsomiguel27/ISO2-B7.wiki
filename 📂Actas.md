@@ -7,6 +7,7 @@
 | [Acta 4](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-4)  | Comprobación final de planificación y preparación del entorno | 06/11/2025 |
 | [Acta 5](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-5)  | Reunión crítica sobre continuidad del sistema | 13/11/2025 |
 | [Acta 6](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-6) | Corrección en la implementación con Maven | 21/11/2025 |
+| [Acta 7](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-7)| Reunión crítica que permite el correcto desarrollo del sistema | 27/11/2025 |
 ## 📑 Acta 1
 ### 📘Título
 Organización y reparto de roles
@@ -83,7 +84,7 @@ Definir claramente los primeros pasos del trabajo teórico 2, esto incluye:
 3. Habilitar en la wiki del proyecto un apartado dedicado a este segundo trabajo teórico
 ## 📑 Acta 7
 ### 📘Título
-Corrección crítica que permite el correcto desarrollo del sistema
+Reunión crítica que permite el correcto desarrollo del sistema
 ### 👥 Asistencia
 Todos los miembros del grupo ❌
 Por motivos de salud el integrante y secretario Mario Burdallo Camargo no ha podido asistir a la reunión convocada para esta semana, no obstante, se le enviará un documento en el que se tendrá por escrito todo lo hablado en la reunión (el contenido de este documento será similar al contenido del apartado Detalles de la reunión)
