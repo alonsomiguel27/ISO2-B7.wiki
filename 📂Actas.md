@@ -98,3 +98,17 @@ Además, debemos cambiar el documento de gestión de la configuración, ya que n
 ### 🔥 Objetivos siguiente reunión
 Comprobar que el trabajo en iteraciones ya es correcto y que podemos llegar al plazo de entrega
 Dejar prácticamente terminado el trabajo teórico, para poder realizar revisiones sobre este con tiempo
+## 📑 Acta 8
+### 📘Título
+Verificación de planificación
+### 👥 Asistencia
+Todos los miembros del grupo ✅
+### 📖 Detalles de la reunión
+Fijados en la anterior acta los objetivos para esta semana, vamos a repasar los siguientes:
+1. Tras la reunión con Jared, se solventaron todas las dudas que teníamos respecto a la implementación en maven, a día de hoy, y aunque no cumplamos con la agenda inicial (como ya dejamos constancia, ya que para llegar al plazo fijado, vamos a realizar desarrollo los fines de semana).
+Por el momento, no hemos presentado problemas significativos que nos haya impedido realizar el desarrollo.
+2. Respecto al trabajo teórico, se han creado todos los repositorios para cada problema, y se subirá con fecha límite al 5/12/2025, todo el código de los correspodientes problemas, para que cada pareja pueda realizar el paso 2 y 3.
+Para el componente 6, se ha implementado un código que difiere del resto, debido a que en el diagrama de clases no habíamos reflejado la clase préstamo, hemos creado nosotros una.
+### 🔥 Objetivos siguiente reunión
+Seguir avanzando en el desarrollo y resolver posibles problemas que han surgido durante la semana
+Revisión del trabajo teórico
