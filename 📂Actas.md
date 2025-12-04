@@ -8,6 +8,7 @@
 | [Acta 5](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-5)  | Reunión crítica sobre continuidad del sistema | 13/11/2025 |
 | [Acta 6](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-6) | Corrección en la implementación con Maven | 21/11/2025 |
 | [Acta 7](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-7)| Reunión crítica que permite el correcto desarrollo del sistema | 27/11/2025 |
+| [Acta 8](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-8) | Verificación de planificación |  04/12/2025 |
 ## 📑 Acta 1
 ### 📘Título
 Organización y reparto de roles
