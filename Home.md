@@ -25,3 +25,7 @@ La implementación del proyecto se apoyará en una metodología de desarrollo es
 | Planificación del proyecto | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/alonso_miguel_alu_uclm_es/IQBfsu7PxGLqTI5flkWqXjGlAV1rY_IlsQrDNUnEQ-bzhFg?e=0pYVTW) |
 | Gestión de calidad | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/IQD1oVlisHCcS4mJKmJ84UcwARJC9VTSapSZctOG0mb6UzM?e=Mq40xo) |
 | Gestión de configuración | [Abrir documento](https://pruebasaluuclm-my.sharepoint.com/:w:/g/personal/alonso_miguel_alu_uclm_es/IQCzbjkA4atqTKBhooTyE-SeAekXsvr7JkpUWCv9ymQBWe4?e=kpf15i) |
+# 🔗 Enlaces repositorios
+| Repositorio Problema 1 | Repositorio Problema 2 | Repositorio Problema 3 |
+| :---: | :---: | :---: |
+| [![Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)](https://github.com/Maanu24sc/ISO2-2025-GrupoB7-Testing-P1) | [![Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)](https://github.com/arturodomenechh/ISO-2025-GRUPO-B7-Testing-P2) | [![Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)](https://github.com/alonsomiguel27/ISO2-2025-GRUPOB7-TESTING-P3) |
