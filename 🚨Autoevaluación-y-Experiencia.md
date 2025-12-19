@@ -13,7 +13,9 @@ Aunque hayan surgido inconvenientes durante el proyecto considero que somos un e
 Como coordinador, agradezco a los compañeros que he tenido ya que sin su dedicación en las respectivas áreas, el proyecto no hubiese tenido el mismo resultado.
 ### Experiencia: 
 La experiencia de coordinar este proyecto ha sido especialmente enriquecedora y formativa, ya que me ha permitido asumir un rol muy cercano al que se desempeña en un entorno profesional real. Más allá de los aspectos técnicos, he aprendido la importancia de la organización, la gestión del tiempo y, sobre todo, de la comunicación efectiva dentro de un equipo con perfiles y responsabilidades diferentes.
+
 Uno de los mayores aprendizajes ha sido comprobar cómo una mala planificación o una comunicación poco clara en las primeras fases puede generar problemas importantes, y cómo una buena coordinación y seguimiento continuo pueden reconducir la situación y mejorar notablemente el rendimiento del equipo. Ver la evolución del grupo, desde un inicio desorganizado hasta una dinámica de trabajo mucho más sólida y eficiente, ha sido especialmente satisfactorio.
+
 Asimismo, compaginar este proyecto con otras asignaturas exigentes me ha obligado a mejorar mi capacidad de priorización y a gestionar mejor la presión de los plazos, habilidades que considero fundamentales para mi futuro profesional. En conjunto, ha sido una experiencia exigente pero muy positiva, que me ha permitido desarrollar competencias clave en liderazgo, organización y trabajo en equipo, y que sin duda me será de gran utilidad en futuros proyectos académicos y laborales
 ## Mario Burdallo Camargo (Secretario)
 ### Autoevaluación: 
