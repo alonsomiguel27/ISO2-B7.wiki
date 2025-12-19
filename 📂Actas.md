@@ -9,6 +9,7 @@
 | [Acta 6](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-6) | Corrección en la implementación con Maven | 21/11/2025 |
 | [Acta 7](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-7)| Reunión crítica que permite el correcto desarrollo del sistema | 27/11/2025 |
 | [Acta 8](https://github.com/alonsomiguel27/ISO2-B7/wiki/%F0%9F%93%82Actas#-acta-8) | Verificación de planificación |  04/12/2025 |
+||||
 ## 📑 Acta 1
 ### 📘Título
 Organización y reparto de roles
@@ -113,3 +114,15 @@ Para el componente 6, se ha implementado un código que difiere del resto, debid
 ### 🔥 Objetivos siguiente reunión
 Seguir avanzando en el desarrollo y resolver posibles problemas que han surgido durante la semana
 Revisión del trabajo teórico
+## 📑 Acta 9
+### 📘Título
+Finalización y entrega del proyecto
+### 👥 Asistencia
+Todos los miembros del grupo ✅
+### 📖 Detalles de la reunión
+Primero que detallar que por cuestiones personales, no se puedo celebrar la reunión la semana previa a la entrega, lo cual tampoco causó malestar en el estado del proyecto ya que teníamos todo bien fijado y definido, simplemente, era una reunión de seguimiento.
+En esta última reunión, hemos verificado que todo el proyecto se ha implementado correctamente, como se ha indicado en actas anteriores, por cuestiones organizativas, reajustamos nuestra agenda para llegar en plazo a la entrega marcada (19/12/2025), ya que, aunque esto supusiese trabajar los fines de semana e incluso hacer un esfuerzo extra para sacar adelante una iteración planificada para 2 días, realizarla en 1, no nos supuso ningún inconveniente realizar este esfuerzo "extra", ya que nuestro principal objetivo era el proyecto.
+Hoy, hemos verificado que todas las iteraciones estuviesen implementadas, una vez verificado, Hugo, uno de nuestros expertos en GitHub, ha realizado un merge a la rama main, para incluir la versión final y operativa (bajo las condiciones del proyecto que no hacía falta código funcional) de la arquitectura cliente-servidor.
+Hemos verificado el segundo trabajo teórico, todos sus pasos, la implementación en código, el aspecto más teórico (documento de pruebas en cada uno de los repositorios habilitados) y el testing, en este paso hemos realizado gran hincapié.
+Una vez que entre todos los miembros del grupo hemos acordado que el estado que presenta nuestro proyecto es el esperado, finalizamos la reunión para que cada uno pudiese realizar su autoevaluación y experiencia.
+### 🔥 Objetivos siguiente reunión
