@@ -26,7 +26,10 @@ En conjunto, considero que ha sido una experiencia exigente pero muy positiva, q
 
 ## Hugo Arévalo Llamosas (Experto en GitHub)
 ### Autoevaluación:
+A lo largo del proyecto he tratado de implementar mis conocimientos sobre github de la mejor forma posible, buscando facilitar lo máximo posible a mis compañeros el uso de git para mantener un control de versiones correcto.
+Durante todo este proceso han aparecido una serie de problemas y obstáculos que han requerido de trabajo en equipo para ser superados, creo que he sido capaz de aportar conocimientos útiles para resolver este tipo de problemas y he participado de forma satisfactoria en superar los objetivos requeridos para superar la práctica de forma correcta.
 ### Experiencia:
+Tanto yo como mis compañeros hemos aprendido a manejar de forma correcta las herramientas necesarias para completar el desarrollo correcto del proyecto. Los desafíos y desajustes que han surgido a lo largo del proyecto nos han dado herramientas y conocimientos prácticos que solo pueden ser obtenidos con experiencias tan cercanas a un proyecto real como esta práctica. He mejorado mis habilidades para usar git a lo largo del desarrollo del proyecto y he aprendido el manejo de Maven y como implementar el testing para un sistema de forma correcta
 ## Marcos Heredia Cerro (Experto en Maven)
 ### Autoevaluación:
 Considero que mi desempeño en el proyecto como Experto en Maven ha sido muy satisfactorio, por lo que estimo una nota individual de 9.
