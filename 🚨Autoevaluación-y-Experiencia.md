@@ -17,7 +17,18 @@ Mi paso por este trabajo ha sido un aprendizaje constante sobre la importancia d
 ### Experiencia:
 ## Marcos Heredia Cerro (Experto en Maven)
 ### Autoevaluación:
+Considero que mi desempeño en el proyecto como Experto en Maven ha sido muy satisfactorio, por lo que estimo una nota individual de 9.
+Desde el inicio del laboratorio, Maven fue una de las herramientas que más dificultades nos generó como equipo, provocando retrasos y una planificación inicial poco realista. Sin embargo, a medida que fui adquiriendo mayor dominio de la herramienta, pude aportar soluciones claras y ayudar a estructurar correctamente el proyecto, contribuyendo de forma directa a que el equipo pasara de una situación de sobrecoste a una fase de trabajo más estable y eficiente.
+
+A nivel de grupo, considero que el trabajo realizado merece una nota de 9, ya que, aunque el inicio fue complicado, supimos reorganizarnos, corregir errores importantes y cumplir con los objetivos marcados, entregando finalmente un proyecto sólido, bien estructurado y correctamente documentado.
 ### Experiencia:
+Mi experiencia en este laboratorio ha sido muy positiva y formativa. Al principio, el uso de Maven supuso un gran reto, ya que no teníamos experiencia previa con esta herramienta y su configuración inicial fue una de las principales causas de los problemas del proyecto. Esto me llevó a dedicar tiempo adicional a comprender su estructura, la gestión de dependencias y la correcta organización de los módulos del proyecto.
+
+Gracias a las reuniones semanales y al trabajo conjunto con el resto del equipo, especialmente con los compañeros encargados de tareas relacionadas con Maven, fuimos aclarando conceptos y mejorando progresivamente la estructura del proyecto. Esto permitió implementar correctamente las pruebas con JUnit y facilitar el desarrollo de las iteraciones posteriores, que resultaron mucho más fluidas que las iniciales.
+
+A nivel personal, este laboratorio me ha servido para comprender la importancia de establecer una buena base técnica desde las primeras fases del proyecto y de mantener una comunicación clara con el equipo. Reconozco que en las fases iniciales podría haber explicado mejor algunos aspectos de Maven, pero considero que supe adaptarme, aprender rápidamente y mejorar mi aportación conforme avanzaba el proyecto.
+
+En definitiva, ha sido una experiencia exigente pero muy enriquecedora, que me ha permitido adquirir conocimientos prácticos sobre Maven y sobre el trabajo en equipo en un entorno similar al profesional, aprendizajes que sin duda me serán útiles en el futuro.
 ## Arturo Domenech Castellanos (Experto en Maven)
 ### Autoevaluación:
 ### Experiencia:
