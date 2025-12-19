@@ -4,8 +4,11 @@ Se incluirá de cada miembro del equipo una valoración tanto de sí mismo como 
 ## Alonso De Miguel Herencia (Coordinador)
 ### Autoevaluación:
  Desde el rol de Coordinador, considero que mi principal responsabilidad ha sido organizar el trabajo del equipo, asegurar el cumplimiento de los plazos y servir como nexo entre las distintas áreas técnicas del proyecto. Aunque el inicio del laboratorio fue complejo debido a la falta de experiencia previa con algunas herramientas y a una planificación inicial poco realista, creo que supe reaccionar a tiempo, reajustando tareas, priorizando entregables y fomentando una dinámica de trabajo más estructurada y constante.
+
 He intentado mantener una comunicación fluida con todos los miembros del equipo, organizando reuniones semanales y haciendo un seguimiento continuo del progreso, lo que permitió detectar problemas a tiempo y evitar retrasos mayores. Además, he procurado que las decisiones importantes se tomaran de forma consensuada, escuchando las aportaciones técnicas de los expertos en cada área antes de cerrar soluciones definitivas.
+
 Como aspecto de mejora, reconozco que en las primeras fases del proyecto podría haber insistido más en una planificación inicial más detallada y en una distribución más precisa de las tareas, lo que habría reducido parte de la incertidumbre y el sobrecoste inicial. No obstante, considero que mi implicación ha sido constante y que he cumplido de forma responsable con las funciones propias del rol de Coordinador. Por ello, estimo que mi calificación individual debería ser un 9, y que el trabajo del equipo en su conjunto también merece un 9, tanto por la calidad del resultado final como por la evolución positiva del grupo a lo largo del proyecto.
+
 Aunque hayan surgido inconvenientes durante el proyecto considero que somos un equipo muy unido y comprometido, lo que nos ha permitido tener un "buen rollo" durante todo el transcurso del proyecto y evitar situaciones tensas propias de momentos en los que pensábamos que nos llegábamos o que teníamos que reajustar todo por completo.
 Como coordinador, agradezco a los compañeros que he tenido ya que sin su dedicación en las respectivas áreas, el proyecto no hubiese tenido el mismo resultado.
 ### Experiencia: 
