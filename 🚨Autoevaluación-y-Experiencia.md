@@ -43,6 +43,16 @@ A nivel personal, este laboratorio me ha servido para comprender la importancia 
 En definitiva, ha sido una experiencia exigente pero muy enriquecedora, que me ha permitido adquirir conocimientos prácticos sobre Maven y sobre el trabajo en equipo en un entorno similar al profesional, aprendizajes que sin duda me serán útiles en el futuro.
 ## Arturo Domenech Castellanos (Experto en Maven)
 ### Autoevaluación:
+Considero que mi participación en el proyecto ha sido constante y comprometida, especialmente en el ámbito técnico relacionado con Maven y la estructuración del proyecto. Desde las primeras iteraciones, Maven supuso una de las principales dificultades para el equipo, tanto por la falta de experiencia previa como por la complejidad de organizar correctamente módulos, dependencias y pruebas. Ante esta situación, dediqué un esfuerzo importante a comprender en profundidad el funcionamiento de la herramienta y a aplicar soluciones que permitieran estabilizar el desarrollo.
+
+A lo largo del proyecto, colaboré activamente en la configuración del entorno, la resolución de errores relacionados con dependencias y la correcta integración de las pruebas con JUnit, lo que facilitó que el trabajo posterior del equipo fuera más fluido y ordenado. Además, apoyé a mis compañeros resolviendo dudas técnicas y revisando configuraciones para evitar errores recurrentes.
+
+Soy consciente de que, en las fases iniciales, podría haber anticipado algunos problemas técnicos y explicado con mayor claridad ciertos aspectos de Maven para acelerar el ritmo de trabajo del grupo. No obstante, considero que mi implicación ha sido elevada y que he aportado valor técnico de forma continuada. Por ello, estimo que mi calificación individual debería ser un 9, y considero que el trabajo del equipo en su conjunto también merece un 9, debido a la calidad final del proyecto y a nuestra capacidad para adaptarnos y superar las dificultades iniciales.
 ### Experiencia:
+La experiencia de realizar este proyecto ha sido muy enriquecedora tanto a nivel técnico como personal. Uno de los mayores aprendizajes ha sido comprender la importancia de sentar una base técnica sólida desde las primeras fases del desarrollo, ya que errores iniciales en la configuración pueden arrastrar problemas durante todo el proyecto si no se corrigen a tiempo.
+
+Trabajar con Maven en un proyecto de este tamaño me ha permitido adquirir una visión mucho más práctica y realista de la gestión de dependencias, la organización modular y la integración de pruebas, aspectos fundamentales en entornos profesionales. Asimismo, el trabajo en equipo me ha ayudado a mejorar mi capacidad para comunicar conceptos técnicos y a coordinarme con compañeros que desempeñaban roles distintos al mío.
+
+Aunque compaginar este proyecto con otras asignaturas exigentes ha supuesto un reto, la experiencia me ha servido para mejorar mi organización personal, priorizar tareas y adaptarme a una dinámica de trabajo más profesional. En conjunto, considero que ha sido un trabajo exigente pero muy positivo, que me ha permitido desarrollar habilidades técnicas y de colaboración que serán clave en futuros proyectos académicos y profesionales.
 
 
